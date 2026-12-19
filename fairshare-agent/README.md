@@ -1,5 +1,5 @@
 # Fairshare
-edited
+edited again
 Fairshare splits a shared trip bill to the cent and prints who should pay whom. The CI pipeline installs dependencies, lints the source, and runs the test suite.
 
 ```bash
